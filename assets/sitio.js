@@ -94,6 +94,19 @@
   document.querySelectorAll("a[data-proposal], .email, .address").forEach(link => {
     link.addEventListener("click", () => track("clic_contacto", {motivo: link.dataset.proposal || "general"}));
   });
+  // Construir el destino solo al pulsar, sin exponerlo al pasar el cursor.
+  document.querySelectorAll("button[data-chat]").forEach(button => {
+    button.addEventListener("click", () => {
+      const recipient = ["56", "9", "5864", "4776"].join("");
+      const message = button.dataset.chat === "alianzas"
+        ? "¡Hola! Me gustaría conversar sobre una propuesta comercial para FritHurra!"
+        : "¡Hola! Me gustaría saber más sobre FritHurra!";
+      window.open("https://wa.me/" + recipient + "?text=" + encodeURIComponent(message),
+        "_blank", "noopener,noreferrer");
+      track("clic_contacto", { motivo: "whatsapp_" + button.dataset.chat });
+    });
+    button.hidden = false;
+  });
   const copy = find("#copy");
   if (navigator.clipboard && navigator.clipboard.writeText) {
     copy.hidden = false;

@@ -30,6 +30,8 @@ h2+p{margin-top:24px}
 .button.small{font-size:16px;min-height:48px;padding:10px 23px}
 .outline{background:transparent;color:var(--ink)}
 .button.yellow{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}
+.button.whatsapp{color:var(--ink);background:var(--mint);border-color:var(--mint);margin-top:18px;max-width:100%}
+.button.whatsapp .icon{width:23px;height:23px}
 .text-link{gap:7px;border-bottom:2px solid currentColor}
 .text-link .icon,.small .icon{width:1.07em}
 a .icon{transition:transform .18s}
