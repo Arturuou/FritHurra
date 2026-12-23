@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="#081f46">
+  <title>Polera de FritHurra!</title>
+  <circle cx="50" cy="50" r="49" fill="#47ded4"/>
+  <g transform="rotate(8 50 50)">
+    <path d="M10 38Q18 20 36 17Q48 35 64 17Q81 20 90 38L78 51L72 46L73 79Q52 85 27 79L28 46L22 51Z" fill="#fffaf0" stroke="#081f46" stroke-width="4.5" stroke-linejoin="round"/>
+    <ellipse cx="41" cy="44" rx="3.5" ry="5"/>
+    <path d="M62 40L55 44L62 47" fill="none" stroke="#081f46" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M39 53Q50 57 61 53Q58 72 44 63Q41 61 39 53Z"/>
+  </g>
+</svg>

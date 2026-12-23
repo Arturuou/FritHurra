@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 333 93" role="img" aria-label="FritHurra!">
+  <title>FritHurra!</title>
+  <g fill="#081f46" transform="translate(14 10) rotate(-2 130 25) skewX(-11)">
+    <path d="M5 12C-5 13-4 2 5 1Q18-1 36 0C44 0 43 11 36 12H20V22L32 21C39 21 38 33 31 33H20V48C20 58 5 59 5 51Z"/>
+    <path id="erre" d="M39 21C39 14 51 13 52 19L52 23Q57 13 64 15C72 17 68 30 62 30C54 30 53 35 53 40V50C53 58 39 58 39 51Z"/>
+    <path d="M69 23C69 14 83 13 83 21V50C83 58 69 59 69 51Z"/>
+    <ellipse cx="76.5" cy="6" rx="7.8" ry="7.5"/>
+    <path d="M91 26Q84 27 85 21Q85 16 91 15Q92 4 100 4Q106 4 105 15H112C118 15 117 26 111 26H105V40C105 45 109 45 112 42C117 39 120 48 114 53C106 60 91 57 91 45Z"/>
+    <path d="M120 8C120-1 135-3 135 6V22L149 21V7C149-2 164-3 164 5V49C164 58 149 59 149 51V33L135 34V49C135 58 120 59 120 51Z"/>
+    <path d="M168 22C168 14 182 13 182 21V40C182 47 190 43 190 36V22C190 14 204 13 204 21V50C204 57 193 58 191 53L190 50C183 61 168 59 168 46Z" transform="translate(15) scale(.91 1)"/>
+    <use href="#erre" transform="translate(168 0) scale(.91 1)"/>
+    <use href="#erre" transform="translate(194 0) scale(.91 1)"/>
+    <path fill-rule="evenodd" d="M278 20C278 14 290 13 290 21V50Q290 56 284 56Q278 56 277 51C273 59 253 62 253 42C253 19 269 9 278 20ZM276 28C271 25 267 35 267 40C267 49 276 44 276 33Z" transform="translate(5) scale(.99 1)"/>
+    <path d="M295 8C295-2 311-3 311 6L308 33C307 40 297 41 297 34Z"/>
+    <circle cx="302" cy="49" r="8"/>
+  </g>
+  <path d="M142 70Q188 90 249 63C255 60 258 64 253 68Q204 102 141 77C134 74 136 67 142 70Z" fill="#ff5114"/>
+</svg>
