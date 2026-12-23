@@ -22,6 +22,7 @@
       showMenu(false);
       toggle.focus();
     }
+    if (event.key === "Tab" && !event.shiftKey && event.target === menu.lastElementChild) showMenu(false);
     if (event.key === "Tab" && !event.shiftKey && event.target === toggle && header.classList.contains("open")) {
       event.preventDefault();
       menu.querySelector("a").focus();
@@ -51,7 +52,7 @@
   const track = (name, fields) => {
     if (measure && window.gtag) window.gtag("event", name, fields);
   };
-  if (!find('meta[name="preview"]') && measure && location.protocol === "https:") {
+  if (measure && location.protocol === "https:") {
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag("js", new Date());
@@ -90,7 +91,7 @@
   });
   modal.addEventListener("close", () => find(".form-space").replaceChildren());
 
-  document.querySelectorAll("a[href^='mailto:']").forEach(link => {
+  document.querySelectorAll("a[data-proposal], .email, .address").forEach(link => {
     link.addEventListener("click", () => track("clic_contacto", {motivo: link.dataset.proposal || "general"}));
   });
   const copy = find("#copy");
